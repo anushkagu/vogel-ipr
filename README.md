@@ -1,1 +1,1 @@
-# vogel-ipr
+# Vogels-IPR-Reservoir-Analysis
